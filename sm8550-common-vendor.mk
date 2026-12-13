@@ -1227,12 +1227,10 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-service-qti \
     android.hardware.identity-service-qti \
     android.hardware.security.keymint-service-qti \
-    dolbycodec2 \
     qconfigservice \
     qcrilNrd \
     sxrservice \
     vendor.dolby.hardware.dms@2.0-service \
-    vendor.dolby.media.c2@1.0-service \
     vendor.qti.esepowermanager@1.1-service \
     vendor.qti.hardware.capabilityconfigstore@1.0-service \
     vendor.qti.hardware.display.composer-service_sm8550 \
